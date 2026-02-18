@@ -1,0 +1,7 @@
+C:\Users\PC\source\repos\GCDApp\GCDApp\bin\Debug\GCDApp.exe.config
+C:\Users\PC\source\repos\GCDApp\GCDApp\bin\Debug\GCDApp.exe
+C:\Users\PC\source\repos\GCDApp\GCDApp\bin\Debug\GCDApp.pdb
+C:\Users\PC\source\repos\GCDApp\GCDApp\obj\Debug\GCDApp.csproj.AssemblyReference.cache
+C:\Users\PC\source\repos\GCDApp\GCDApp\obj\Debug\GCDApp.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\GCDApp\GCDApp\obj\Debug\GCDApp.exe
+C:\Users\PC\source\repos\GCDApp\GCDApp\obj\Debug\GCDApp.pdb
